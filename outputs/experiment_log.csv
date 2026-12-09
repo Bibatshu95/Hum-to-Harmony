@@ -1,0 +1,8 @@
+run_id,date,notebook,hypothesis,change,result,decision
+1,2026-11-17,01,pYIN can transcribe my humming into notes,Ran pYIN on 5 hums,Mostly works but a fake C2 at the start of every hum; notes flicker between neighbours (e.g. D#3/E3); some repeated notes merge,Fix the noise first
+2,2026-11-17,01,Background noise causes the fake C2,Loudness gate: ignore frames more than 25 dB below the loudest,Fake C2 removed from all 5 hums; real notes unchanged,Keep
+3,2026-11-17,01,Median smoothing will stop notes flickering,Smoothing window 1 / 5 / 9 frames,Window 5 added notes never hummed; window 9 merged repeated notes (hum_2: six D#3 became two); flicker in hum_1 unchanged,Turn smoothing off
+4,2026-11-18,02,A Markov chain beats guessing the most common step,Order-2 Markov on intervals; 80/20 split,33.2% next-step accuracy vs 18.9% naive baseline,Keep as baseline
+5,2026-11-18,02,Temperature controls how adventurous the output is,Markov continuations of hum_4 at temperature 0.5 / 1.0 / 1.5,0.5 mostly in key; 1.0 and 1.5 drift out of key,Need a model that knows the key
+6,2026-11-18,03,An LSTM trained on tunes moved to C will stay in key and add rhythm,2-layer LSTM; pitch + duration; 10 epochs,Best test loss at epoch 4 (41.4% pitch accuracy); overfitting after,Keep best epoch
+7,2026-11-18,03,The LSTM keeps more notes in key than Markov,5 hums x 10 samples x 3 temperatures; % of notes in the hum's key,LSTM 100% / 98% / 90% vs Markov 55% / 60% / 54% (temperature 0.5 / 1.0 / 1.5),LSTM is the main model
