@@ -4,7 +4,7 @@
 
 ![Notes in the hum's key: Markov vs LSTM](outputs/markov_vs_lstm_inkey.png)
 
-**Demo video:** [to be added], **Model card:** [MODEL_CARD.md](MODEL_CARD.md) (to be added)
+**Demo video:** [to be added], **Model card:** 
 
 ## About
 
