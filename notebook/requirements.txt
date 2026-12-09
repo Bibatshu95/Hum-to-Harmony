@@ -1,6 +1,0 @@
-librosa
-pretty_midi
-torch
-numpy
-matplotlib
-soundfile
