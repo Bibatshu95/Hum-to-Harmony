@@ -35,7 +35,7 @@
 | Objective | Training vs test loss over 10 epochs | Test loss lowest at epoch 4, then rises while training loss keeps falling: overfitting. Best epoch kept |
 | Objective | % of generated notes in the hum's key (5 hums × 10 samples × 3 temperatures) | LSTM 100% / 98% / 90% vs Markov 55% / 60% / 54% at temperature 0.5 / 1.0 / 1.5 |
 | Objective | Pitch tracking errors on my hums | Loudness gate removed a false low note from all 5 hums; median smoothing rejected (it added or merged notes) |
-| Subjective | Listening / think-aloud test with 5 people |User testing: "5 listeners rated 6 blind clips (3 Markov, 3 LSTM continuations of my hums) for musicality, fit and surprise (1–5). LSTM fitted the start better (3.93 vs 3.60) but was not rated more musical (3.67 vs 3.80) or surprising (3.60 vs 3.67). 3 of 5 said a melody the AI finishes would be the AI's."|
+| Subjective | Blind listening test with 5 people (1–5 ratings) | LSTM fitted the start better (3.93 vs 3.60); musicality (3.67 vs 3.80) and surprise (3.60 vs 3.67) similar. 3 of 5 felt an AI-finished melody would be the AI's. Small sample, not statistically significant. |
 
 ## Limitations and bias
 
