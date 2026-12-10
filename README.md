@@ -68,7 +68,7 @@ Training settings are in [`config.yaml`](config.yaml); experiments are logged in
   - Markov next-step accuracy on unseen tunes: **33.2%**, against a naive baseline of 18.9%.
   - LSTM pitch accuracy on unseen tunes: **41.4%** at its best epoch (4); test loss rises after that (overfitting, see `outputs/lstm_loss_curve.png`).
   - Notes generated in the hum's key (5 hums × 10 samples): **LSTM 90–100% vs Markov 54–60%** across temperatures 0.5–1.5.
-- **User testing:** [to be added: who tested it, the task, and the main findings]
+- **User testing:** User testing: "5 listeners rated 6 blind clips (3 Markov, 3 LSTM continuations of my hums) for musicality, fit and surprise (1–5). LSTM fitted the start better (3.93 vs 3.60) but was not rated more musical (3.67 vs 3.80) or surprising (3.60 vs 3.67). 3 of 5 said a melody the AI finishes would be the AI's."
 
 ## Limitations
 
