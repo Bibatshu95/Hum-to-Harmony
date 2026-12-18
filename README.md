@@ -96,4 +96,4 @@ src/               reusable code
 - [librosa](https://librosa.org/) (pYIN pitch tracking: Mauch & Dixon, 2014), [pretty_midi](https://github.com/craffel/pretty-midi), [PyTorch](https://pytorch.org/)
 - [Nottingham folk tune dataset](https://github.com/jukedeck/nottingham-dataset), cleaned by Jukedeck
 - Key finding based on the Krumhansl–Schmuckler key profiles
-- Claude (Anthropic) was used as an for drafting documentation; details are in the AI declaration form of my report.
+- Claude (Anthropic) was used for drafting documentation and for assist with code failures, to generate a pipeline diagram and google form for listening test ; details are in the AI declaration form of my report.
